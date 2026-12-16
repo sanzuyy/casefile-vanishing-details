@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casefile: Vanishing Details — a spot-the-difference investigation</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #17110c;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  #wrap { position: relative; }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 24px 80px rgba(0,0,0,.75), 0 4px 18px rgba(0,0,0,.6);
+    cursor: none;
+    background: #241a12;
+  }
+  #testout {
+    position: absolute; left: -9999px; top: 0;
+    color: #fff; font: 12px monospace; white-space: pre;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="board" width="1280" height="720"></canvas>
+  <div id="testout"></div>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
